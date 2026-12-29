@@ -1670,3 +1670,8 @@ a {
 .teaser-title { font-size: 1.7rem; font-weight: 900; line-height: 1.12; text-transform: uppercase; color: #fff; }
 .teaser-rule { display: block; width: 46px; height: 2px; margin: 14px auto 0; background: var(--cyan); }
 .teaser-count { display: block; margin-top: 12px; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.02em; color: var(--text-muted); }
+
+/* Footer link back to the Dylan Does AI hub */
+.footer-bottom .hub-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.footer-bottom .hub-link:hover { opacity: 0.8; }
+@media (max-width: 640px) { .footer-bottom .hub-link { display: inline-flex; align-items: center; min-height: 44px; } }
