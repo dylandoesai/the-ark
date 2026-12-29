@@ -1644,3 +1644,29 @@ a {
   audio { height: 44px; min-height: 44px; }
   .angle-pill, .merch-cat, .squad-role, .brand-sub, .hero-tagline, .lane-pill-kicker, .show-badge, .podcast-strip-label, .divider-badge { font-size: 0.6875rem; }
 }
+
+/* === Book 2 coming-soon card, 2026-12-29 === */
+.book2-card { margin-top: 28px; scroll-margin-top: 90px; }
+.teaser-cover {
+  aspect-ratio: 2 / 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  padding: 26px 18px;
+  background:
+    radial-gradient(circle at 50% 46%, var(--cyan-glow) 0%, transparent 58%),
+    linear-gradient(180deg, var(--bg-elevated) 0%, var(--bg-obsidian) 100%);
+}
+.teaser-kicker, .teaser-foot {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+.teaser-foot { color: var(--text-muted); }
+.teaser-title { font-size: 1.7rem; font-weight: 900; line-height: 1.12; text-transform: uppercase; color: #fff; }
+.teaser-rule { display: block; width: 46px; height: 2px; margin: 14px auto 0; background: var(--cyan); }
+.teaser-count { display: block; margin-top: 12px; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.02em; color: var(--text-muted); }
