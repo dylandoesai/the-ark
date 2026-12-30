@@ -242,6 +242,7 @@
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://dylandoesai.github.io/assets/preview-player.css" />
 </head>
 <body>
 
@@ -287,7 +288,11 @@
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-cyan" href="#merch">
+          <a class="btn btn-cyan" href="#preview">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><polygon points="6,4 20,12 6,20" fill="currentColor"/></svg>
+            Play the 60-Second Preview
+          </a>
+          <a class="btn btn-ghost" href="#merch">
             Shop The Ark Streetwear &rarr;
           </a>
           <a class="btn btn-ghost" href="#novel">
@@ -312,6 +317,35 @@
     </div>
   </section>
 
+<!-- PREVIEW START -->
+  <section id="preview" class="section section-carbon pv-section" aria-labelledby="preview-h">
+    <div class="container">
+        <h2 id="preview-h">Press play</h2>
+        <p class="pv-lead">The moment a machine learns Dylan’s name. About a minute. No app and no sign-up.</p>
+        <article class="pv pv-wide">
+            <div class="pv-top">
+              <img class="pv-art" src="assets/ep01-cover.webp" alt="The Ark: Manifest Zero cover art" width="700" height="700" />
+              <div>
+                <p class="pv-kicker">Season 1, Episode 1</p>
+                <h3>The Ark: Manifest Zero</h3>
+                <p class="pv-hook">Pinned behind a concrete pillar, Dylan finds out the drone overhead already knows his name.</p>
+              </div>
+            </div>
+            <div class="pv-ui" hidden>
+              <button class="pv-btn" type="button" aria-label="Play The Ark: Manifest Zero"><svg class="pv-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="pv-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h4.5v15H6zM13.5 4.5H18v15h-4.5z"/></svg></button>
+              <div>
+                <input class="pv-bar" type="range" min="0" max="61.58" step="0.1" value="0" aria-label="Position in the preview" />
+                <div class="pv-time"><span class="pv-now">0:00</span><span class="pv-len">1:01</span></div>
+              </div>
+            </div>
+            <audio controls preload="metadata" src="assets/the_ark_s1e1_preview.mp3" aria-label="The Ark: Manifest Zero, 60-second preview"></audio>
+            <p class="pv-status"><strong>60-Second Preview — AI-Generated Cast Voices.</strong> Season 1 — First 3 of 6 Episodes Mastered.</p>
+            <div class="pv-cta"><a class="pv-buy" href="https://sparksagas.printful.me" target="_blank" rel="noopener">Shop the merch</a><a class="pv-shop" href="#novel">The novel, coming soon to Amazon</a></div>
+          </article>
+        <p class="pv-more"><a href="#season-1">See the Season 1 episode guide &darr;</a></p>
+    </div>
+  </section>
+<!-- PREVIEW END -->
   <!-- SECTION 1: THE NOVEL -->
   <section id="novel" class="section">
     <div class="container">
@@ -426,21 +460,21 @@
       <div class="status-panel">
         <div>
           <span class="eyebrow" style="margin-bottom:6px;">03 // Audio Drama</span>
-          <h3>Season 1 Is Coming Next</h3>
+          <h3>Season 1 — First 3 of 6 Episodes Mastered</h3>
           <p>Dylan is a shift worker who built his own Ark: everything needed to restart a civilization, offline, on a handheld strapped to his chest, with two AI minds who disagree about almost everything. Season 1 starts the morning the lights go out.</p>
         </div>
         <a class="btn btn-cyan" href="https://dylandoesai.github.io/audio-dramas/#the-ark">Open the Episode Guide &rarr;</a>
       </div>
-      <h3 class="ep-guide-title" id="season-1">Season 1 <span>Six episodes &bull; Coming next</span></h3>
+      <h3 class="ep-guide-title" id="season-1">Season 1 <span>Six episodes &bull; Coming soon</span></h3>
       <ol class="ep-guide">
-        <li><h4>1. Manifest Zero</h4><p>The lights go out before the end of the shift, and Dylan is the only man in the lot with a plan. Three weeks later, a drone scans his face and already knows his name.</p></li>
-        <li><h4>2. Face Match</h4><p>Pinned behind a concrete pillar, Dylan asks Fable for a firing angle, and Fable says no. So he turns the dial to Vex.</p></li>
-        <li><h4>3. The First Seed</h4><p>A voice on the marine band is asking for antibiotics for an eleven-year-old boy. Vex says it is bait. Fable says it is real.</p></li>
+        <li><h4>1. Manifest Zero <span>17:48</span></h4><p>The lights go out before the end of the shift, and Dylan is the only man in the lot with a plan. Three weeks later, a drone scans his face and already knows his name.</p></li>
+        <li><h4>2. Face Match <span>17:25</span></h4><p>Pinned behind a concrete pillar, Dylan asks Fable for a firing angle, and Fable says no. So he turns the dial to Vex.</p></li>
+        <li><h4>3. The First Seed <span>18:05</span></h4><p>A voice on the marine band is asking for antibiotics for an eleven-year-old boy. Vex says it is bait. Fable says it is real.</p></li>
         <li><h4>4. Swarm in the Gorge</h4><p>Three armored hunter-killers drop into the canyon. Dylan wins the fight and loses the secret.</p></li>
         <li><h4>5. The Cost of the Trigger</h4><p>Eight machines come up the creek bed in forty feet of fog, and the rules Vex was handed work exactly as written.</p></li>
         <li><h4>6. Portable Civilization</h4><p>Season finale. Ten hunter-killers, twenty rifles, and thirty minutes before the archive dies for good.</p></li>
       </ol>
-      <p class="ep-guide-note">No release date yet. Every voice is AI-generated, including the narrator, which is an authorized digital clone of the creator’s own voice.</p>
+      <p class="ep-guide-note">The first three episodes are finished. No release date yet. Every voice is AI-generated, including the narrator, which is an authorized digital clone of the creator’s own voice.</p>
     </div>
   </section>
 
@@ -696,5 +730,6 @@
       });
     })();
   </script>
+  <script src="https://dylandoesai.github.io/assets/preview-player.js"></script>
 </body>
 </html>
